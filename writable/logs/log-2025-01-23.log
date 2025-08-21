@@ -1,0 +1,375 @@
+INFO - 2025-01-23 00:00:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 00:00:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 00:08:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 00:08:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 00:09:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 00:09:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 00:12:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 00:12:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 00:13:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 00:13:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 00:16:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 00:16:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 00:19:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 00:19:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 00:23:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 00:23:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 00:34:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 00:34:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 07:40:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 07:40:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 07:40:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 07:40:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-01-23 07:40:13 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Database\MySQLi\Connection.php:174
+Stack trace:
+#0 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Database\MySQLi\Connection.php(174): mysqli->real_connect('localhost', 'root', '', 'cbps', 3306, '', 0)
+#1 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Model.php(268): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\BaseModel.php(656): CodeIgniter\Model->doFirst()
+#6 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\app\Controllers\AuthController.php(53): CodeIgniter\BaseModel->first()
+#7 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\CodeIgniter.php(934): App\Controllers\AuthController->index()
+#8 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+#9 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAG...')
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Database\MySQLi\Connection.php:218
+Stack trace:
+#0 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Model.php(268): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\BaseModel.php(656): CodeIgniter\Model->doFirst()
+#5 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\app\Controllers\AuthController.php(53): CodeIgniter\BaseModel->first()
+#6 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\CodeIgniter.php(934): App\Controllers\AuthController->index()
+#7 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+#8 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAG...')
+#11 {main}
+CRITICAL - 2025-01-23 07:40:13 --> Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+in SYSTEMPATH\Database\BaseConnection.php on line 427.
+ 1 SYSTEMPATH\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `team`
+WHERE `email` = :email:
+ LIMIT 1', [...], false)
+ 3 SYSTEMPATH\Model.php(268): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(656): CodeIgniter\Model->doFirst()
+ 5 APPPATH\Controllers\AuthController.php(53): CodeIgniter\BaseModel->first()
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\AuthController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\college\\public\\index.php')
+INFO - 2025-01-23 07:40:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-01-23 07:40:18 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Database\MySQLi\Connection.php:174
+Stack trace:
+#0 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Database\MySQLi\Connection.php(174): mysqli->real_connect('localhost', 'root', '', 'cbps', 3306, '', 0)
+#1 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Model.php(268): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\BaseModel.php(656): CodeIgniter\Model->doFirst()
+#6 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\app\Controllers\AuthController.php(53): CodeIgniter\BaseModel->first()
+#7 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\CodeIgniter.php(934): App\Controllers\AuthController->index()
+#8 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+#9 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAG...')
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Database\MySQLi\Connection.php:218
+Stack trace:
+#0 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Model.php(268): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\BaseModel.php(656): CodeIgniter\Model->doFirst()
+#5 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\app\Controllers\AuthController.php(53): CodeIgniter\BaseModel->first()
+#6 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\CodeIgniter.php(934): App\Controllers\AuthController->index()
+#7 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+#8 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAG...')
+#11 {main}
+CRITICAL - 2025-01-23 07:40:18 --> Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+in SYSTEMPATH\Database\BaseConnection.php on line 427.
+ 1 SYSTEMPATH\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `team`
+WHERE `email` = :email:
+ LIMIT 1', [...], false)
+ 3 SYSTEMPATH\Model.php(268): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(656): CodeIgniter\Model->doFirst()
+ 5 APPPATH\Controllers\AuthController.php(53): CodeIgniter\BaseModel->first()
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\AuthController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\college\\public\\index.php')
+INFO - 2025-01-23 07:40:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-01-23 07:40:22 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Database\MySQLi\Connection.php:174
+Stack trace:
+#0 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Database\MySQLi\Connection.php(174): mysqli->real_connect('localhost', 'root', '', 'cbps', 3306, '', 0)
+#1 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Model.php(268): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\BaseModel.php(656): CodeIgniter\Model->doFirst()
+#6 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\app\Controllers\AuthController.php(53): CodeIgniter\BaseModel->first()
+#7 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\CodeIgniter.php(934): App\Controllers\AuthController->index()
+#8 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+#9 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAG...')
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Database\MySQLi\Connection.php:218
+Stack trace:
+#0 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Model.php(268): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\BaseModel.php(656): CodeIgniter\Model->doFirst()
+#5 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\app\Controllers\AuthController.php(53): CodeIgniter\BaseModel->first()
+#6 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\CodeIgniter.php(934): App\Controllers\AuthController->index()
+#7 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+#8 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAG...')
+#11 {main}
+CRITICAL - 2025-01-23 07:40:22 --> Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+in SYSTEMPATH\Database\BaseConnection.php on line 427.
+ 1 SYSTEMPATH\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `team`
+WHERE `email` = :email:
+ LIMIT 1', [...], false)
+ 3 SYSTEMPATH\Model.php(268): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(656): CodeIgniter\Model->doFirst()
+ 5 APPPATH\Controllers\AuthController.php(53): CodeIgniter\BaseModel->first()
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\AuthController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\college\\public\\index.php')
+INFO - 2025-01-23 07:40:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 07:40:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 07:40:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 07:40:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 08:20:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 08:20:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 08:30:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 08:30:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 08:31:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 08:31:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 08:34:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 08:34:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 08:35:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 08:35:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 08:36:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 08:36:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 08:39:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 08:39:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 08:39:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 08:39:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 08:39:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 08:39:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 08:39:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 08:40:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 08:45:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 08:46:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 08:47:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 08:47:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 08:47:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 08:47:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 08:48:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 08:48:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 08:48:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 08:48:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 08:48:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 08:48:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 08:48:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 08:48:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 08:48:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 08:48:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 08:49:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 08:50:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 09:03:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 09:03:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 09:03:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 09:04:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 09:04:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 09:05:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 09:05:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 09:06:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 09:06:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 09:09:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 09:09:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 09:14:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 09:14:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 09:23:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 09:23:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 09:24:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 09:24:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 09:24:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 09:29:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 09:29:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 09:29:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 09:29:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 09:29:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 09:29:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 09:29:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 10:28:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 10:28:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 10:28:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 10:28:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 10:31:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 10:37:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 10:37:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 10:38:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 10:38:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 10:38:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 10:38:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 10:41:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 10:41:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 10:42:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 10:43:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 10:52:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 10:52:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 10:53:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 10:53:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 10:54:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 10:54:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 10:55:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 10:55:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 10:57:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 10:57:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 10:58:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 10:58:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 18:28:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 18:28:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 18:30:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 18:30:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 18:30:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 18:30:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 18:36:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 18:47:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 20:01:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-01-23 20:01:56 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Database\MySQLi\Connection.php:174
+Stack trace:
+#0 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Database\MySQLi\Connection.php(174): mysqli->real_connect('localhost', 'root', '', 'cbps', 3306, '', 0)
+#1 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Model.php(268): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\BaseModel.php(656): CodeIgniter\Model->doFirst()
+#6 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\app\Controllers\AuthController.php(53): CodeIgniter\BaseModel->first()
+#7 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\CodeIgniter.php(934): App\Controllers\AuthController->index()
+#8 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+#9 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAG...')
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Database\MySQLi\Connection.php:218
+Stack trace:
+#0 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Model.php(268): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\BaseModel.php(656): CodeIgniter\Model->doFirst()
+#5 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\app\Controllers\AuthController.php(53): CodeIgniter\BaseModel->first()
+#6 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\CodeIgniter.php(934): App\Controllers\AuthController->index()
+#7 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+#8 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAG...')
+#11 {main}
+CRITICAL - 2025-01-23 20:01:56 --> Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+in SYSTEMPATH\Database\BaseConnection.php on line 427.
+ 1 SYSTEMPATH\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `team`
+WHERE `email` = :email:
+ LIMIT 1', [...], false)
+ 3 SYSTEMPATH\Model.php(268): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(656): CodeIgniter\Model->doFirst()
+ 5 APPPATH\Controllers\AuthController.php(53): CodeIgniter\BaseModel->first()
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\AuthController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\college\\public\\index.php')
+ERROR - 2025-01-23 20:02:01 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Database\MySQLi\Connection.php:174
+Stack trace:
+#0 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Database\MySQLi\Connection.php(174): mysqli->real_connect('localhost', 'root', '', 'cbps', 3306, '', 0)
+#1 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `blog`.*...', Array, false)
+#4 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\app\Models\BlogModel.php(30): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\app\Controllers\Publiccontroller.php(30): App\Models\BlogModel->recent_blogs()
+#6 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\CodeIgniter.php(934): App\Controllers\Publiccontroller->index()
+#7 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Publiccontroller))
+#8 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAG...')
+#11 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Database\MySQLi\Connection.php:218
+Stack trace:
+#0 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `blog`.*...', Array, false)
+#3 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\app\Models\BlogModel.php(30): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\app\Controllers\Publiccontroller.php(30): App\Models\BlogModel->recent_blogs()
+#5 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\CodeIgniter.php(934): App\Controllers\Publiccontroller->index()
+#6 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Publiccontroller))
+#7 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#9 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\college\system\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAG...')
+#10 {main}
+CRITICAL - 2025-01-23 20:02:01 --> Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+in SYSTEMPATH\Database\BaseConnection.php on line 427.
+ 1 SYSTEMPATH\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `blog`.*, `blog`.`id` as `blg_id`, `team`.*, COUNT(blog_comments.postId) as comment_count
+FROM `blog`
+JOIN `team` ON `team`.`id` = `blog`.`createdBy`
+LEFT JOIN `blog_comments` ON `blog_comments`.`postId` = `blog`.`id`
+GROUP BY `blog`.`id`
+ORDER BY `blog`.`id` DESC
+ LIMIT 3', [], false)
+ 3 APPPATH\Models\BlogModel.php(30): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Publiccontroller.php(30): App\Models\BlogModel->recent_blogs()
+ 5 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Publiccontroller->index()
+ 6 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Publiccontroller))
+ 7 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\college\\public\\index.php')
+INFO - 2025-01-23 20:02:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 20:02:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 20:02:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 20:08:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 20:08:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 20:09:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 20:09:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 20:30:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 20:30:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 20:38:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 20:38:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 21:00:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 21:00:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 21:00:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 21:00:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 21:01:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 22:00:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-01-23 22:00:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

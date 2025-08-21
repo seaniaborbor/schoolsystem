@@ -1,0 +1,331 @@
+CRITICAL - 2025-05-26 04:26:01 --> Undefined constant "public_assets"
+in APPPATH\Views\public\list_courses.php on line 8.
+ 1 SYSTEMPATH\View\View.php(213): include()
+ 2 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('public/list_courses', [], true)
+ 4 APPPATH\Controllers\PubController\CoursesController.php(30): view('public/list_courses', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\PubController\CoursesController->index()
+ 6 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PubController\CoursesController))
+ 7 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\ansu\\public\\index.php')
+CRITICAL - 2025-05-26 04:57:23 --> Undefined array key "category_name"
+in APPPATH\Views\public\list_courses.php on line 66.
+ 1 APPPATH\Views\public\list_courses.php(66): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "category_name"', 'C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\ansu\\app\\Views\\public\\list_courses.php', 66)
+ 2 SYSTEMPATH\View\View.php(213): include('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\ansu\\app\\Views\\public\\list_courses.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('public/list_courses', [], true)
+ 5 APPPATH\Controllers\PubController\CoursesController.php(37): view('public/list_courses', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\PubController\CoursesController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PubController\CoursesController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\ansu\\public\\index.php')
+ERROR - 2025-05-26 05:08:48 --> mysqli_sql_exception: Unknown column 'created_at' in 'order clause' in C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\app\Controllers\PubController\CoursesController.php(39): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\CodeIgniter.php(934): App\Controllers\PubController\CoursesController->index()
+#8 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PubController\CoursesController))
+#9 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAG...')
+#12 {main}
+CRITICAL - 2025-05-26 05:08:48 --> Unknown column 'created_at' in 'order clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query('SELECT *
+FROM `blog`
+ORDER BY `created_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `blog`
+ORDER BY `created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `blog`
+ORDER BY `created_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `blog`
+ORDER BY `created_at` DESC', [], false)
+ 5 SYSTEMPATH\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\PubController\CoursesController.php(39): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\PubController\CoursesController->index()
+ 9 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PubController\CoursesController))
+10 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\ansu\\public\\index.php')
+ERROR - 2025-05-26 05:09:19 --> mysqli_sql_exception: Unknown column 'created_at' in 'order clause' in C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\app\Controllers\PubController\CoursesController.php(39): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\CodeIgniter.php(934): App\Controllers\PubController\CoursesController->index()
+#8 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PubController\CoursesController))
+#9 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAG...')
+#12 {main}
+CRITICAL - 2025-05-26 05:09:19 --> Unknown column 'created_at' in 'order clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query('SELECT *
+FROM `blog`
+ORDER BY `created_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `blog`
+ORDER BY `created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `blog`
+ORDER BY `created_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `blog`
+ORDER BY `created_at` DESC', [], false)
+ 5 SYSTEMPATH\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\PubController\CoursesController.php(39): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\PubController\CoursesController->index()
+ 9 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PubController\CoursesController))
+10 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\ansu\\public\\index.php')
+ERROR - 2025-05-26 05:09:20 --> mysqli_sql_exception: Unknown column 'created_at' in 'order clause' in C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\app\Controllers\PubController\CoursesController.php(39): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\CodeIgniter.php(934): App\Controllers\PubController\CoursesController->index()
+#8 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PubController\CoursesController))
+#9 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAG...')
+#12 {main}
+CRITICAL - 2025-05-26 05:09:20 --> Unknown column 'created_at' in 'order clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query('SELECT *
+FROM `blog`
+ORDER BY `created_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `blog`
+ORDER BY `created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `blog`
+ORDER BY `created_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `blog`
+ORDER BY `created_at` DESC', [], false)
+ 5 SYSTEMPATH\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\PubController\CoursesController.php(39): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\PubController\CoursesController->index()
+ 9 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PubController\CoursesController))
+10 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\ansu\\public\\index.php')
+ERROR - 2025-05-26 05:09:21 --> mysqli_sql_exception: Unknown column 'created_at' in 'order clause' in C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\app\Controllers\PubController\CoursesController.php(39): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\CodeIgniter.php(934): App\Controllers\PubController\CoursesController->index()
+#8 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PubController\CoursesController))
+#9 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAG...')
+#12 {main}
+CRITICAL - 2025-05-26 05:09:21 --> Unknown column 'created_at' in 'order clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query('SELECT *
+FROM `blog`
+ORDER BY `created_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `blog`
+ORDER BY `created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `blog`
+ORDER BY `created_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `blog`
+ORDER BY `created_at` DESC', [], false)
+ 5 SYSTEMPATH\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\PubController\CoursesController.php(39): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\PubController\CoursesController->index()
+ 9 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PubController\CoursesController))
+10 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\ansu\\public\\index.php')
+ERROR - 2025-05-26 05:09:58 --> mysqli_sql_exception: Unknown column 'created_at' in 'order clause' in C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\app\Controllers\PubController\CoursesController.php(39): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\CodeIgniter.php(934): App\Controllers\PubController\CoursesController->index()
+#8 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PubController\CoursesController))
+#9 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAG...')
+#12 {main}
+CRITICAL - 2025-05-26 05:09:58 --> Unknown column 'created_at' in 'order clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query('SELECT *
+FROM `blog`
+ORDER BY `created_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `blog`
+ORDER BY `created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `blog`
+ORDER BY `created_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `blog`
+ORDER BY `created_at` DESC', [], false)
+ 5 SYSTEMPATH\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\PubController\CoursesController.php(39): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\PubController\CoursesController->index()
+ 9 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PubController\CoursesController))
+10 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\ansu\\public\\index.php')
+ERROR - 2025-05-26 05:10:05 --> mysqli_sql_exception: Unknown column 'created_at' in 'order clause' in C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\app\Controllers\PubController\CoursesController.php(39): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\CodeIgniter.php(934): App\Controllers\PubController\CoursesController->index()
+#8 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PubController\CoursesController))
+#9 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAG...')
+#12 {main}
+CRITICAL - 2025-05-26 05:10:05 --> Unknown column 'created_at' in 'order clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query('SELECT *
+FROM `blog`
+ORDER BY `created_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `blog`
+ORDER BY `created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `blog`
+ORDER BY `created_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `blog`
+ORDER BY `created_at` DESC', [], false)
+ 5 SYSTEMPATH\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\PubController\CoursesController.php(39): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\PubController\CoursesController->index()
+ 9 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PubController\CoursesController))
+10 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\ansu\\public\\index.php')
+CRITICAL - 2025-05-26 10:17:24 --> Invalid file: "public/course_detail.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('public/course_detail.php')
+ 2 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('public/course_detail', [], true)
+ 3 APPPATH\Controllers\PubController\CoursesController.php(69): view('public/course_detail', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\PubController\CoursesController->view('10')
+ 5 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PubController\CoursesController))
+ 6 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\ansu\\public\\index.php')
+ERROR - 2025-05-26 11:00:48 --> mysqli_sql_exception: Unknown column 'createdAt' in 'order clause' in C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\app\Controllers\PubController\CoursesController.php(81): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\CodeIgniter.php(934): App\Controllers\PubController\CoursesController->view('15')
+#8 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PubController\CoursesController))
+#9 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\ansu\system\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAG...')
+#12 {main}
+CRITICAL - 2025-05-26 11:00:48 --> Unknown column 'createdAt' in 'order clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query('SELECT *
+FROM `coursestable`
+WHERE `courseCategory` = \'Article\'
+AND `courseId` != \'15\'
+ORDER BY `createdAt` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `coursestable`
+WHERE `courseCategory` = \'Article\'
+AND `courseId` != \'15\'
+ORDER BY `createdAt` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `coursestable`
+WHERE `courseCategory` = \'Article\'
+AND `courseId` != \'15\'
+ORDER BY `createdAt` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `coursestable`
+WHERE `courseCategory` = :courseCategory:
+AND `courseId` != :courseId:
+ORDER BY `createdAt` DESC', [...], false)
+ 5 SYSTEMPATH\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\PubController\CoursesController.php(81): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\PubController\CoursesController->view('15')
+ 9 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PubController\CoursesController))
+10 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\ansu\\public\\index.php')
+CRITICAL - 2025-05-26 11:02:53 --> Call to undefined function character_limiter()
+in APPPATH\Views\public\course_detail.php on line 46.
+ 1 SYSTEMPATH\View\View.php(213): include()
+ 2 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('public/course_detail', [], true)
+ 4 APPPATH\Controllers\PubController\CoursesController.php(83): view('public/course_detail', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\PubController\CoursesController->view('14')
+ 6 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PubController\CoursesController))
+ 7 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\ansu\\public\\index.php')
+CRITICAL - 2025-05-26 11:03:57 --> Undefined array key "id"
+in APPPATH\Views\public\course_detail.php on line 47.
+ 1 APPPATH\Views\public\course_detail.php(47): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id"', 'C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\ansu\\app\\Views\\public\\course_detail.php', 47)
+ 2 SYSTEMPATH\View\View.php(213): include('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\ansu\\app\\Views\\public\\course_detail.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('public/course_detail', [], true)
+ 5 APPPATH\Controllers\PubController\CoursesController.php(83): view('public/course_detail', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\PubController\CoursesController->view('14')
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PubController\CoursesController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\ansu\\public\\index.php')
+CRITICAL - 2025-05-26 23:09:15 --> Call to undefined method App\Models\BlogModel::recent_blogs
+in SYSTEMPATH\Model.php on line 842.
+ 1 APPPATH\Controllers\Publiccontroller.php(30): CodeIgniter\Model->__call('recent_blogs', [])
+ 2 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Publiccontroller->index()
+ 3 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Publiccontroller))
+ 4 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\ansu\\public\\index.php')

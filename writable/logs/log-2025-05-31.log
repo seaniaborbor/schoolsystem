@@ -1,0 +1,444 @@
+ERROR - 2025-05-31 16:44:37 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\Users\PYTHAGORAS\Desktop\codeigniter projects\highschool\system\Database\MySQLi\Connection.php:174
+Stack trace:
+#0 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\highschool\system\Database\MySQLi\Connection.php(174): mysqli->real_connect('localhost', 'root', '', 'ansu_db', 3306, '', 0)
+#1 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\highschool\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\highschool\system\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\highschool\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\highschool\system\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\highschool\system\BaseModel.php(618): CodeIgniter\Model->doFindAll(5, 0)
+#6 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\highschool\app\Controllers\Publiccontroller.php(48): CodeIgniter\BaseModel->findAll(5)
+#7 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\highschool\system\CodeIgniter.php(934): App\Controllers\Publiccontroller->index()
+#8 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\highschool\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Publiccontroller))
+#9 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\highschool\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\highschool\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\highschool\system\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAG...')
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\Users\PYTHAGORAS\Desktop\codeigniter projects\highschool\system\Database\MySQLi\Connection.php:218
+Stack trace:
+#0 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\highschool\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\highschool\system\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\highschool\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\highschool\system\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\highschool\system\BaseModel.php(618): CodeIgniter\Model->doFindAll(5, 0)
+#5 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\highschool\app\Controllers\Publiccontroller.php(48): CodeIgniter\BaseModel->findAll(5)
+#6 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\highschool\system\CodeIgniter.php(934): App\Controllers\Publiccontroller->index()
+#7 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\highschool\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Publiccontroller))
+#8 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\highschool\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\highschool\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\highschool\system\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAG...')
+#11 {main}
+CRITICAL - 2025-05-31 16:44:37 --> Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+in SYSTEMPATH\Database\BaseConnection.php on line 427.
+ 1 SYSTEMPATH\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `blog`
+ORDER BY `id` DESC
+ LIMIT 5', [], false)
+ 3 SYSTEMPATH\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(618): CodeIgniter\Model->doFindAll(5, 0)
+ 5 APPPATH\Controllers\Publiccontroller.php(48): CodeIgniter\BaseModel->findAll(5)
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Publiccontroller->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Publiccontroller))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\public\\index.php')
+ERROR - 2025-05-31 16:44:52 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\Users\PYTHAGORAS\Desktop\codeigniter projects\highschool\system\Database\MySQLi\Connection.php:174
+Stack trace:
+#0 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\highschool\system\Database\MySQLi\Connection.php(174): mysqli->real_connect('localhost', 'root', '', 'ansu_db', 3306, '', 0)
+#1 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\highschool\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\highschool\system\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\highschool\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\highschool\system\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\highschool\system\BaseModel.php(618): CodeIgniter\Model->doFindAll(5, 0)
+#6 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\highschool\app\Controllers\Publiccontroller.php(48): CodeIgniter\BaseModel->findAll(5)
+#7 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\highschool\system\CodeIgniter.php(934): App\Controllers\Publiccontroller->index()
+#8 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\highschool\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Publiccontroller))
+#9 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\highschool\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\highschool\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\highschool\system\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAG...')
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\Users\PYTHAGORAS\Desktop\codeigniter projects\highschool\system\Database\MySQLi\Connection.php:218
+Stack trace:
+#0 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\highschool\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\highschool\system\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\highschool\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\highschool\system\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\highschool\system\BaseModel.php(618): CodeIgniter\Model->doFindAll(5, 0)
+#5 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\highschool\app\Controllers\Publiccontroller.php(48): CodeIgniter\BaseModel->findAll(5)
+#6 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\highschool\system\CodeIgniter.php(934): App\Controllers\Publiccontroller->index()
+#7 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\highschool\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Publiccontroller))
+#8 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\highschool\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\highschool\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\highschool\system\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAG...')
+#11 {main}
+CRITICAL - 2025-05-31 16:44:52 --> Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+in SYSTEMPATH\Database\BaseConnection.php on line 427.
+ 1 SYSTEMPATH\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `blog`
+ORDER BY `id` DESC
+ LIMIT 5', [], false)
+ 3 SYSTEMPATH\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(618): CodeIgniter\Model->doFindAll(5, 0)
+ 5 APPPATH\Controllers\Publiccontroller.php(48): CodeIgniter\BaseModel->findAll(5)
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Publiccontroller->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Publiccontroller))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\public\\index.php')
+INFO - 2025-05-31 17:06:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 17:06:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 17:06:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 17:06:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 17:07:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 17:07:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 17:08:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 17:11:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 17:15:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 17:16:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 17:16:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 17:16:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 17:16:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 17:16:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 17:16:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 17:17:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 17:17:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 17:27:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 17:33:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 17:35:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 17:35:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 17:36:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 17:37:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 17:37:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 17:38:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 17:52:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 17:52:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-05-31 17:52:29 --> Undefined variable $passLink
+in APPPATH\Views\dashboard\partials\layout.php on line 301.
+ 1 APPPATH\Views\dashboard\partials\layout.php(301): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $passLink', 'C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\app\\Views\\dashboard\\partials\\layout.php', 301)
+ 2 SYSTEMPATH\View\View.php(213): include('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\app\\Views\\dashboard\\partials\\layout.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->render('dashboard/partials/layout', [], true)
+ 5 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('dashboard/classes', [], true)
+ 6 APPPATH\Controllers\ClassesController.php(21): view('dashboard/classes', [])
+ 7 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ClassesController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClassesController))
+ 9 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\public\\index.php')
+INFO - 2025-05-31 17:52:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 17:54:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 17:56:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 17:57:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 18:46:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 18:51:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 19:27:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 19:30:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 19:30:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 19:30:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 19:30:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 19:31:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 19:31:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 19:31:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-05-31 19:31:28 --> Undefined variable $classInfo
+in APPPATH\Controllers\ClassesController.php on line 53.
+ 1 APPPATH\Controllers\ClassesController.php(53): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $classInfo', 'C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\app\\Controllers\\ClassesController.php', 53)
+ 2 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ClassesController->index()
+ 3 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClassesController))
+ 4 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\public\\index.php')
+INFO - 2025-05-31 19:32:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 19:32:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 19:32:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 19:34:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 19:35:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 19:35:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 19:35:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 19:40:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 19:41:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-05-31 19:41:39 --> Undefined array key "id"
+in APPPATH\Views\dashboard\classes.php on line 34.
+ 1 APPPATH\Views\dashboard\classes.php(34): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id"', 'C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\app\\Views\\dashboard\\classes.php', 34)
+ 2 SYSTEMPATH\View\View.php(213): include('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\app\\Views\\dashboard\\classes.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('dashboard/classes', [], true)
+ 5 APPPATH\Controllers\ClassesController.php(61): view('dashboard/classes', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ClassesController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClassesController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\public\\index.php')
+INFO - 2025-05-31 19:42:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 19:42:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 19:43:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 19:44:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 19:45:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 19:45:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 19:48:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 19:49:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 19:50:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 20:10:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 20:11:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 20:11:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 20:28:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 20:28:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-05-31 20:28:33 --> Undefined array key "academicYear"
+in APPPATH\Views\dashboard\classes.php on line 36.
+ 1 APPPATH\Views\dashboard\classes.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "academicYear"', 'C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\app\\Views\\dashboard\\classes.php', 36)
+ 2 SYSTEMPATH\View\View.php(213): include('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\app\\Views\\dashboard\\classes.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('dashboard/classes', [], true)
+ 5 APPPATH\Controllers\ClassesController.php(64): view('dashboard/classes', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ClassesController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClassesController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\public\\index.php')
+INFO - 2025-05-31 20:29:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-05-31 20:29:16 --> Undefined array key "academicYear"
+in APPPATH\Views\dashboard\classes.php on line 36.
+ 1 APPPATH\Views\dashboard\classes.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "academicYear"', 'C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\app\\Views\\dashboard\\classes.php', 36)
+ 2 SYSTEMPATH\View\View.php(213): include('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\app\\Views\\dashboard\\classes.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('dashboard/classes', [], true)
+ 5 APPPATH\Controllers\ClassesController.php(64): view('dashboard/classes', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ClassesController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClassesController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\public\\index.php')
+INFO - 2025-05-31 20:29:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-05-31 20:29:44 --> Undefined array key "academicYear"
+in APPPATH\Views\dashboard\classes.php on line 36.
+ 1 APPPATH\Views\dashboard\classes.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "academicYear"', 'C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\app\\Views\\dashboard\\classes.php', 36)
+ 2 SYSTEMPATH\View\View.php(213): include('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\app\\Views\\dashboard\\classes.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('dashboard/classes', [], true)
+ 5 APPPATH\Controllers\ClassesController.php(64): view('dashboard/classes', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ClassesController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClassesController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\public\\index.php')
+INFO - 2025-05-31 20:29:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-05-31 20:29:45 --> Undefined array key "academicYear"
+in APPPATH\Views\dashboard\classes.php on line 36.
+ 1 APPPATH\Views\dashboard\classes.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "academicYear"', 'C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\app\\Views\\dashboard\\classes.php', 36)
+ 2 SYSTEMPATH\View\View.php(213): include('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\app\\Views\\dashboard\\classes.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('dashboard/classes', [], true)
+ 5 APPPATH\Controllers\ClassesController.php(64): view('dashboard/classes', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ClassesController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClassesController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\public\\index.php')
+INFO - 2025-05-31 20:29:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-05-31 20:29:46 --> Undefined array key "academicYear"
+in APPPATH\Views\dashboard\classes.php on line 36.
+ 1 APPPATH\Views\dashboard\classes.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "academicYear"', 'C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\app\\Views\\dashboard\\classes.php', 36)
+ 2 SYSTEMPATH\View\View.php(213): include('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\app\\Views\\dashboard\\classes.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('dashboard/classes', [], true)
+ 5 APPPATH\Controllers\ClassesController.php(64): view('dashboard/classes', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ClassesController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClassesController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\public\\index.php')
+INFO - 2025-05-31 20:30:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-05-31 20:30:46 --> Undefined array key "academicYear"
+in APPPATH\Views\dashboard\classes.php on line 36.
+ 1 APPPATH\Views\dashboard\classes.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "academicYear"', 'C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\app\\Views\\dashboard\\classes.php', 36)
+ 2 SYSTEMPATH\View\View.php(213): include('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\app\\Views\\dashboard\\classes.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('dashboard/classes', [], true)
+ 5 APPPATH\Controllers\ClassesController.php(64): view('dashboard/classes', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ClassesController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClassesController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\public\\index.php')
+INFO - 2025-05-31 20:31:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-05-31 20:31:24 --> Undefined array key "academicYearId"
+in APPPATH\Views\dashboard\classes.php on line 36.
+ 1 APPPATH\Views\dashboard\classes.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "academicYearId"', 'C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\app\\Views\\dashboard\\classes.php', 36)
+ 2 SYSTEMPATH\View\View.php(213): include('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\app\\Views\\dashboard\\classes.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('dashboard/classes', [], true)
+ 5 APPPATH\Controllers\ClassesController.php(64): view('dashboard/classes', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ClassesController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClassesController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\public\\index.php')
+INFO - 2025-05-31 20:32:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-05-31 20:32:12 --> Undefined array key "academicyear"
+in APPPATH\Controllers\ClassesController.php on line 26.
+ 1 APPPATH\Controllers\ClassesController.php(26): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "academicyear"', 'C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\app\\Controllers\\ClassesController.php', 26)
+ 2 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ClassesController->index()
+ 3 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClassesController))
+ 4 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\public\\index.php')
+INFO - 2025-05-31 20:32:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 20:33:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 20:33:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-05-31 20:33:24 --> Undefined array key "academicYearId"
+in APPPATH\Views\dashboard\classes.php on line 36.
+ 1 APPPATH\Views\dashboard\classes.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "academicYearId"', 'C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\app\\Views\\dashboard\\classes.php', 36)
+ 2 SYSTEMPATH\View\View.php(213): include('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\app\\Views\\dashboard\\classes.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('dashboard/classes', [], true)
+ 5 APPPATH\Controllers\ClassesController.php(67): view('dashboard/classes', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ClassesController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClassesController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\public\\index.php')
+INFO - 2025-05-31 20:34:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-05-31 20:34:18 --> Undefined array key "academicYearId"
+in APPPATH\Views\dashboard\classes.php on line 36.
+ 1 APPPATH\Views\dashboard\classes.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "academicYearId"', 'C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\app\\Views\\dashboard\\classes.php', 36)
+ 2 SYSTEMPATH\View\View.php(213): include('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\app\\Views\\dashboard\\classes.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('dashboard/classes', [], true)
+ 5 APPPATH\Controllers\ClassesController.php(67): view('dashboard/classes', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ClassesController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClassesController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\public\\index.php')
+INFO - 2025-05-31 20:39:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-05-31 20:39:34 --> Undefined array key "academicYearId"
+in APPPATH\Views\dashboard\classes.php on line 36.
+ 1 APPPATH\Views\dashboard\classes.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "academicYearId"', 'C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\app\\Views\\dashboard\\classes.php', 36)
+ 2 SYSTEMPATH\View\View.php(213): include('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\app\\Views\\dashboard\\classes.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('dashboard/classes', [], true)
+ 5 APPPATH\Controllers\ClassesController.php(67): view('dashboard/classes', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ClassesController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClassesController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\public\\index.php')
+INFO - 2025-05-31 20:41:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 20:42:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 20:42:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 20:43:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 20:48:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 22:46:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-05-31 22:46:50 --> Array to string conversion
+in APPPATH\Views\dashboard\a_class.php on line 35.
+ 1 APPPATH\Views\dashboard\a_class.php(35): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string conversion', 'C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\app\\Views\\dashboard\\a_class.php', 35)
+ 2 SYSTEMPATH\View\View.php(213): include('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\app\\Views\\dashboard\\a_class.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('dashboard/a_class.php', [], true)
+ 5 APPPATH\Controllers\ClassesController.php(81): view('dashboard/a_class.php', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ClassesController->a_class('2', '1')
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClassesController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\public\\index.php')
+INFO - 2025-05-31 22:47:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-05-31 22:47:51 --> Array to string conversion
+in APPPATH\Views\dashboard\a_class.php on line 35.
+ 1 APPPATH\Views\dashboard\a_class.php(35): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string conversion', 'C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\app\\Views\\dashboard\\a_class.php', 35)
+ 2 SYSTEMPATH\View\View.php(213): include('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\app\\Views\\dashboard\\a_class.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('dashboard/a_class.php', [], true)
+ 5 APPPATH\Controllers\ClassesController.php(81): view('dashboard/a_class.php', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ClassesController->a_class('2', '1')
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClassesController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\public\\index.php')
+INFO - 2025-05-31 22:48:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 22:49:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-05-31 22:49:16 --> Array to string conversion
+in APPPATH\Views\dashboard\a_class.php on line 59.
+ 1 APPPATH\Views\dashboard\a_class.php(59): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string conversion', 'C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\app\\Views\\dashboard\\a_class.php', 59)
+ 2 SYSTEMPATH\View\View.php(213): include('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\app\\Views\\dashboard\\a_class.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('dashboard/a_class.php', [], true)
+ 5 APPPATH\Controllers\ClassesController.php(81): view('dashboard/a_class.php', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ClassesController->a_class('2', '1')
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClassesController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\public\\index.php')
+INFO - 2025-05-31 22:50:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-05-31 22:50:38 --> syntax error, unexpected end of file
+in APPPATH\Views\dashboard\a_class.php on line 90.
+ 1 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('dashboard/a_class.php', [], true)
+ 3 APPPATH\Controllers\ClassesController.php(81): view('dashboard/a_class.php', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ClassesController->a_class('2', '1')
+ 5 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClassesController))
+ 6 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\public\\index.php')
+INFO - 2025-05-31 22:52:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 22:54:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 22:54:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 22:59:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 23:00:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 23:01:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 23:01:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 23:01:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 23:01:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 23:01:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 23:01:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 23:04:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 23:05:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 23:07:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-05-31 23:07:56 --> Undefined array key "className"
+in APPPATH\Views\dashboard\a_class.php on line 10.
+ 1 APPPATH\Views\dashboard\a_class.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "className"', 'C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\app\\Views\\dashboard\\a_class.php', 10)
+ 2 SYSTEMPATH\View\View.php(213): include('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\app\\Views\\dashboard\\a_class.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('dashboard/a_class.php', [], true)
+ 5 APPPATH\Controllers\ClassesController.php(81): view('dashboard/a_class.php', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ClassesController->a_class('2', '1')
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClassesController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\public\\index.php')
+INFO - 2025-05-31 23:09:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-05-31 23:09:11 --> Undefined array key "className"
+in APPPATH\Views\dashboard\a_class.php on line 10.
+ 1 APPPATH\Views\dashboard\a_class.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "className"', 'C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\app\\Views\\dashboard\\a_class.php', 10)
+ 2 SYSTEMPATH\View\View.php(213): include('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\app\\Views\\dashboard\\a_class.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('dashboard/a_class.php', [], true)
+ 5 APPPATH\Controllers\ClassesController.php(81): view('dashboard/a_class.php', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ClassesController->a_class('2', '1')
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClassesController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\public\\index.php')
+INFO - 2025-05-31 23:09:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-05-31 23:09:12 --> Undefined array key "className"
+in APPPATH\Views\dashboard\a_class.php on line 10.
+ 1 APPPATH\Views\dashboard\a_class.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "className"', 'C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\app\\Views\\dashboard\\a_class.php', 10)
+ 2 SYSTEMPATH\View\View.php(213): include('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\app\\Views\\dashboard\\a_class.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('dashboard/a_class.php', [], true)
+ 5 APPPATH\Controllers\ClassesController.php(81): view('dashboard/a_class.php', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ClassesController->a_class('2', '1')
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClassesController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\highschool\\public\\index.php')
+INFO - 2025-05-31 23:09:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 23:10:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 23:10:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 23:10:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 23:10:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 23:14:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-31 23:16:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

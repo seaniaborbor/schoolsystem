@@ -1,0 +1,617 @@
+INFO - 2025-07-22 00:11:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:11:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:13:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:13:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:14:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-07-22 00:14:51 --> Undefined array key "totalPaid"
+in APPPATH\Views\dashboard\stud_receipt.php on line 75.
+ 1 APPPATH\Views\dashboard\stud_receipt.php(75): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "totalPaid"', 'C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\cbps\\app\\Views\\dashboard\\stud_receipt.php', 75)
+ 2 SYSTEMPATH\View\View.php(213): include('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\cbps\\app\\Views\\dashboard\\stud_receipt.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('dashboard/stud_receipt', [], true)
+ 5 APPPATH\Controllers\PaymentController.php(171): view('dashboard/stud_receipt', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\PaymentController->receipt('21')
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PaymentController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\cbps\\public\\index.php')
+INFO - 2025-07-22 00:15:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:15:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:16:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:16:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:18:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:18:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:18:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:18:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:18:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:18:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:21:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:21:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:23:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:23:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:24:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:24:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:24:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:24:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:24:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:24:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:24:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:26:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:26:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:26:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:26:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:26:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:26:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:26:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:26:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:26:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:26:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:27:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:27:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:27:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:27:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:27:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:27:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:28:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:28:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:34:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:34:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:34:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:34:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:35:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:35:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:35:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:35:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:36:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:36:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:36:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:36:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:37:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:37:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:38:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:38:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:38:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:38:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:38:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:38:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:39:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:39:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:39:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:39:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 00:42:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 07:58:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 07:58:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 08:03:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 08:03:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 08:03:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 08:03:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 08:03:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 08:03:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 08:03:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 08:04:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 08:04:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 08:04:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 08:04:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 08:04:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 08:04:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 08:04:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 08:04:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 08:04:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 08:04:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 08:04:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 09:02:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 09:02:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 09:11:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 09:11:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 09:40:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 09:42:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 09:55:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-07-22 09:55:17 --> mysqli_sql_exception: Not unique table/alias: 'students_table' in C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT COALESCE...', 0)
+#1 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COALESCE...')
+#2 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COALESCE...')
+#3 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT COALESCE...', Array, false)
+#4 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\Model.php(268): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\BaseModel.php(656): CodeIgniter\Model->doFirst()
+#6 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\app\Controllers\ClassesController.php(230): CodeIgniter\BaseModel->first()
+#7 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\CodeIgniter.php(934): App\Controllers\ClassesController->get_balance_list('10')
+#8 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClassesController))
+#9 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAG...')
+#12 {main}
+CRITICAL - 2025-07-22 09:55:17 --> Not unique table/alias: 'students_table'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query('SELECT COALESCE(SUM(payments.pmtAmt), 0) as total_paid
+FROM `students_table`
+JOIN `students_table` ON `students_table`.`studentId` = `payments`.`pmtStudId`
+JOIN `requirementstable` ON `requirementstable`.`reqId` = `payments`.`pmtReqId`
+WHERE `students_table`.`studClass` = \'10\'
+AND `students_table`.`studAcademicYear` = \'1\'
+AND `students_table`.`studEnrolCategory` = \'old\'
+AND `requirementstable`.`reqCurrency` = \'USD\'
+ LIMIT 1', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COALESCE(SUM(payments.pmtAmt), 0) as total_paid
+FROM `students_table`
+JOIN `students_table` ON `students_table`.`studentId` = `payments`.`pmtStudId`
+JOIN `requirementstable` ON `requirementstable`.`reqId` = `payments`.`pmtReqId`
+WHERE `students_table`.`studClass` = \'10\'
+AND `students_table`.`studAcademicYear` = \'1\'
+AND `students_table`.`studEnrolCategory` = \'old\'
+AND `requirementstable`.`reqCurrency` = \'USD\'
+ LIMIT 1')
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COALESCE(SUM(payments.pmtAmt), 0) as total_paid
+FROM `students_table`
+JOIN `students_table` ON `students_table`.`studentId` = `payments`.`pmtStudId`
+JOIN `requirementstable` ON `requirementstable`.`reqId` = `payments`.`pmtReqId`
+WHERE `students_table`.`studClass` = \'10\'
+AND `students_table`.`studAcademicYear` = \'1\'
+AND `students_table`.`studEnrolCategory` = \'old\'
+AND `requirementstable`.`reqCurrency` = \'USD\'
+ LIMIT 1')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT COALESCE(SUM(payments.pmtAmt), 0) as total_paid
+FROM `students_table`
+JOIN `students_table` ON `students_table`.`studentId` = `payments`.`pmtStudId`
+JOIN `requirementstable` ON `requirementstable`.`reqId` = `payments`.`pmtReqId`
+WHERE `students_table`.`studClass` = :students_table.studClass:
+AND `students_table`.`studAcademicYear` = :students_table.studAcademicYear:
+AND `students_table`.`studEnrolCategory` = :students_table.studEnrolCategory:
+AND `requirementstable`.`reqCurrency` = :requirementstable.reqCurrency:
+ LIMIT 1', [...], false)
+ 5 SYSTEMPATH\Model.php(268): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(656): CodeIgniter\Model->doFirst()
+ 7 APPPATH\Controllers\ClassesController.php(230): CodeIgniter\BaseModel->first()
+ 8 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ClassesController->get_balance_list('10')
+ 9 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClassesController))
+10 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\cbps\\public\\index.php')
+INFO - 2025-07-22 09:56:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-07-22 09:56:09 --> Undefined property: App\Controllers\ClassesController::$paymentModel
+in APPPATH\Controllers\ClassesController.php on line 223.
+ 1 APPPATH\Controllers\ClassesController.php(223): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\ClassesController::$paymentModel', 'C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\cbps\\app\\Controllers\\ClassesController.php', 223)
+ 2 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ClassesController->get_balance_list('10')
+ 3 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClassesController))
+ 4 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\cbps\\public\\index.php')
+INFO - 2025-07-22 09:56:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-07-22 09:56:47 --> mysqli_sql_exception: Not unique table/alias: 'requirementstable' in C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT COALESCE...', 0)
+#1 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COALESCE...')
+#2 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COALESCE...')
+#3 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT COALESCE...', Array, false)
+#4 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\Model.php(268): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\BaseModel.php(656): CodeIgniter\Model->doFirst()
+#6 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\app\Controllers\ClassesController.php(230): CodeIgniter\BaseModel->first()
+#7 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\CodeIgniter.php(934): App\Controllers\ClassesController->get_balance_list('10')
+#8 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClassesController))
+#9 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAG...')
+#12 {main}
+CRITICAL - 2025-07-22 09:56:47 --> Not unique table/alias: 'requirementstable'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query('SELECT COALESCE(SUM(payments.pmtAmt), 0) as total_paid
+FROM `requirementstable`
+JOIN `students_table` ON `students_table`.`studentId` = `payments`.`pmtStudId`
+JOIN `requirementstable` ON `requirementstable`.`reqId` = `payments`.`pmtReqId`
+WHERE `students_table`.`studClass` = \'10\'
+AND `students_table`.`studAcademicYear` = \'1\'
+AND `students_table`.`studEnrolCategory` = \'old\'
+AND `requirementstable`.`reqCurrency` = \'USD\'
+ LIMIT 1', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COALESCE(SUM(payments.pmtAmt), 0) as total_paid
+FROM `requirementstable`
+JOIN `students_table` ON `students_table`.`studentId` = `payments`.`pmtStudId`
+JOIN `requirementstable` ON `requirementstable`.`reqId` = `payments`.`pmtReqId`
+WHERE `students_table`.`studClass` = \'10\'
+AND `students_table`.`studAcademicYear` = \'1\'
+AND `students_table`.`studEnrolCategory` = \'old\'
+AND `requirementstable`.`reqCurrency` = \'USD\'
+ LIMIT 1')
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COALESCE(SUM(payments.pmtAmt), 0) as total_paid
+FROM `requirementstable`
+JOIN `students_table` ON `students_table`.`studentId` = `payments`.`pmtStudId`
+JOIN `requirementstable` ON `requirementstable`.`reqId` = `payments`.`pmtReqId`
+WHERE `students_table`.`studClass` = \'10\'
+AND `students_table`.`studAcademicYear` = \'1\'
+AND `students_table`.`studEnrolCategory` = \'old\'
+AND `requirementstable`.`reqCurrency` = \'USD\'
+ LIMIT 1')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT COALESCE(SUM(payments.pmtAmt), 0) as total_paid
+FROM `requirementstable`
+JOIN `students_table` ON `students_table`.`studentId` = `payments`.`pmtStudId`
+JOIN `requirementstable` ON `requirementstable`.`reqId` = `payments`.`pmtReqId`
+WHERE `students_table`.`studClass` = :students_table.studClass:
+AND `students_table`.`studAcademicYear` = :students_table.studAcademicYear:
+AND `students_table`.`studEnrolCategory` = :students_table.studEnrolCategory:
+AND `requirementstable`.`reqCurrency` = :requirementstable.reqCurrency:
+ LIMIT 1', [...], false)
+ 5 SYSTEMPATH\Model.php(268): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(656): CodeIgniter\Model->doFirst()
+ 7 APPPATH\Controllers\ClassesController.php(230): CodeIgniter\BaseModel->first()
+ 8 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ClassesController->get_balance_list('10')
+ 9 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClassesController))
+10 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\cbps\\public\\index.php')
+INFO - 2025-07-22 09:57:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-07-22 09:57:59 --> Call to undefined method App\Controllers\ClassesController::select()
+in APPPATH\Controllers\ClassesController.php on line 223.
+ 1 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ClassesController->get_balance_list('10')
+ 2 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClassesController))
+ 3 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\cbps\\public\\index.php')
+INFO - 2025-07-22 09:58:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-07-22 09:58:38 --> Call to undefined method App\Controllers\ClassesController::studentModel()
+in APPPATH\Controllers\ClassesController.php on line 223.
+ 1 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ClassesController->get_balance_list('10')
+ 2 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClassesController))
+ 3 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\cbps\\public\\index.php')
+INFO - 2025-07-22 09:59:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 10:20:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-07-22 10:20:13 --> Undefined property: App\Controllers\ClassesController::$paymentModel
+in APPPATH\Controllers\ClassesController.php on line 237.
+ 1 APPPATH\Controllers\ClassesController.php(237): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\ClassesController::$paymentModel', 'C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\cbps\\app\\Controllers\\ClassesController.php', 237)
+ 2 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ClassesController->get_balance_list('10')
+ 3 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClassesController))
+ 4 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\cbps\\public\\index.php')
+INFO - 2025-07-22 10:22:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-07-22 10:22:03 --> Call to undefined method App\Models\PaymentModel::getTotalPaymentsUSD
+in SYSTEMPATH\Model.php on line 842.
+ 1 APPPATH\Controllers\ClassesController.php(240): CodeIgniter\Model->__call('getTotalPaymentsUSD', [...])
+ 2 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ClassesController->get_balance_list('10')
+ 3 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClassesController))
+ 4 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\cbps\\public\\index.php')
+INFO - 2025-07-22 10:23:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 10:25:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 10:25:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 10:25:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 10:26:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 10:26:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 10:26:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 10:27:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 10:27:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 10:27:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 10:29:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 12:03:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-07-22 12:03:24 --> mysqli_sql_exception: Unknown column 'requirement.reqCurrency' in 'where clause' in C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT COALESCE...', 0)
+#1 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COALESCE...')
+#2 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COALESCE...')
+#3 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT COALESCE...', Array, false)
+#4 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\Model.php(268): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\BaseModel.php(656): CodeIgniter\Model->doFirst()
+#6 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\app\Controllers\ClassesController.php(263): CodeIgniter\BaseModel->first()
+#7 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\CodeIgniter.php(934): App\Controllers\ClassesController->get_balance_list('10')
+#8 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClassesController))
+#9 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAG...')
+#12 {main}
+CRITICAL - 2025-07-22 12:03:24 --> Unknown column 'requirement.reqCurrency' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query('SELECT COALESCE(SUM(reqCost), 0) as total_to_be_paid
+FROM `requirementstable`
+WHERE `reqClassId` = \'10\'
+AND `reqYear` = \'1\'
+AND `requirementType` = \'new\'
+AND `requirement`.`reqCurrency` = \'USD\'
+ LIMIT 1', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COALESCE(SUM(reqCost), 0) as total_to_be_paid
+FROM `requirementstable`
+WHERE `reqClassId` = \'10\'
+AND `reqYear` = \'1\'
+AND `requirementType` = \'new\'
+AND `requirement`.`reqCurrency` = \'USD\'
+ LIMIT 1')
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COALESCE(SUM(reqCost), 0) as total_to_be_paid
+FROM `requirementstable`
+WHERE `reqClassId` = \'10\'
+AND `reqYear` = \'1\'
+AND `requirementType` = \'new\'
+AND `requirement`.`reqCurrency` = \'USD\'
+ LIMIT 1')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT COALESCE(SUM(reqCost), 0) as total_to_be_paid
+FROM `requirementstable`
+WHERE `reqClassId` = :reqClassId:
+AND `reqYear` = :reqYear:
+AND `requirementType` = :requirementType:
+AND `requirement`.`reqCurrency` = :requirement.reqCurrency:
+ LIMIT 1', [...], false)
+ 5 SYSTEMPATH\Model.php(268): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(656): CodeIgniter\Model->doFirst()
+ 7 APPPATH\Controllers\ClassesController.php(263): CodeIgniter\BaseModel->first()
+ 8 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ClassesController->get_balance_list('10')
+ 9 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClassesController))
+10 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\cbps\\public\\index.php')
+INFO - 2025-07-22 12:04:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 12:05:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 12:05:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 12:06:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 12:07:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 12:07:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 12:08:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 12:09:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 12:19:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-07-22 12:19:54 --> mysqli_sql_exception: Unknown column 'requirementstable.reqCurrency' in 'field list' in C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT `student...', 0)
+#1 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `student...')
+#2 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `student...')
+#3 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `student...', Array, false)
+#4 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\app\Controllers\ClassesController.php(292): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\CodeIgniter.php(934): App\Controllers\ClassesController->get_balance_list('10')
+#8 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClassesController))
+#9 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAG...')
+#12 {main}
+CRITICAL - 2025-07-22 12:19:54 --> Unknown column 'requirementstable.reqCurrency' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query('SELECT `students_table`.`studentId`, `requirementstable`.`reqCurrency`, `students_table`.`studentName`, COALESCE(SUM(payments.pmtAmt), 0) as total_paid
+FROM `students_table`
+LEFT JOIN `payments` ON `payments`.`pmtStudId` = `students_table`.`studentId`
+WHERE `students_table`.`studClass` = \'10\'
+AND `students_table`.`studAcademicYear` = \'1\'
+AND `students_table`.`studEnrolCategory` = \'new\'
+AND `requirementstable`.`reqCurrency` = \'USD\'
+GROUP BY `students_table`.`studentId`, `students_table`.`studentName`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `students_table`.`studentId`, `requirementstable`.`reqCurrency`, `students_table`.`studentName`, COALESCE(SUM(payments.pmtAmt), 0) as total_paid
+FROM `students_table`
+LEFT JOIN `payments` ON `payments`.`pmtStudId` = `students_table`.`studentId`
+WHERE `students_table`.`studClass` = \'10\'
+AND `students_table`.`studAcademicYear` = \'1\'
+AND `students_table`.`studEnrolCategory` = \'new\'
+AND `requirementstable`.`reqCurrency` = \'USD\'
+GROUP BY `students_table`.`studentId`, `students_table`.`studentName`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `students_table`.`studentId`, `requirementstable`.`reqCurrency`, `students_table`.`studentName`, COALESCE(SUM(payments.pmtAmt), 0) as total_paid
+FROM `students_table`
+LEFT JOIN `payments` ON `payments`.`pmtStudId` = `students_table`.`studentId`
+WHERE `students_table`.`studClass` = \'10\'
+AND `students_table`.`studAcademicYear` = \'1\'
+AND `students_table`.`studEnrolCategory` = \'new\'
+AND `requirementstable`.`reqCurrency` = \'USD\'
+GROUP BY `students_table`.`studentId`, `students_table`.`studentName`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `students_table`.`studentId`, `requirementstable`.`reqCurrency`, `students_table`.`studentName`, COALESCE(SUM(payments.pmtAmt), 0) as total_paid
+FROM `students_table`
+LEFT JOIN `payments` ON `payments`.`pmtStudId` = `students_table`.`studentId`
+WHERE `students_table`.`studClass` = :students_table.studClass:
+AND `students_table`.`studAcademicYear` = :students_table.studAcademicYear:
+AND `students_table`.`studEnrolCategory` = :students_table.studEnrolCategory:
+AND `requirementstable`.`reqCurrency` = :requirementstable.reqCurrency:
+GROUP BY `students_table`.`studentId`, `students_table`.`studentName`', [...], false)
+ 5 SYSTEMPATH\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\ClassesController.php(292): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ClassesController->get_balance_list('10')
+ 9 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClassesController))
+10 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\cbps\\public\\index.php')
+INFO - 2025-07-22 12:20:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-07-22 12:20:30 --> mysqli_sql_exception: Unknown column 'requirementstable.reqCurrency' in 'field list' in C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT `student...', 0)
+#1 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `student...')
+#2 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `student...')
+#3 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `student...', Array, false)
+#4 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\app\Controllers\ClassesController.php(292): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\CodeIgniter.php(934): App\Controllers\ClassesController->get_balance_list('10')
+#8 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClassesController))
+#9 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAG...')
+#12 {main}
+CRITICAL - 2025-07-22 12:20:30 --> Unknown column 'requirementstable.reqCurrency' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query('SELECT `students_table`.`studentId`, `requirementstable`.`reqCurrency`, `students_table`.`studentName`, COALESCE(SUM(payments.pmtAmt), 0) as total_paid
+FROM `students_table`
+LEFT JOIN `payments` ON `payments`.`pmtStudId` = `students_table`.`studentId`
+WHERE `students_table`.`studClass` = \'10\'
+AND `students_table`.`studAcademicYear` = \'1\'
+AND `students_table`.`studEnrolCategory` = \'new\'
+AND `requirementstable`.`reqCurrency` = \'USD\'
+GROUP BY `students_table`.`studentId`, `students_table`.`studentName`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `students_table`.`studentId`, `requirementstable`.`reqCurrency`, `students_table`.`studentName`, COALESCE(SUM(payments.pmtAmt), 0) as total_paid
+FROM `students_table`
+LEFT JOIN `payments` ON `payments`.`pmtStudId` = `students_table`.`studentId`
+WHERE `students_table`.`studClass` = \'10\'
+AND `students_table`.`studAcademicYear` = \'1\'
+AND `students_table`.`studEnrolCategory` = \'new\'
+AND `requirementstable`.`reqCurrency` = \'USD\'
+GROUP BY `students_table`.`studentId`, `students_table`.`studentName`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `students_table`.`studentId`, `requirementstable`.`reqCurrency`, `students_table`.`studentName`, COALESCE(SUM(payments.pmtAmt), 0) as total_paid
+FROM `students_table`
+LEFT JOIN `payments` ON `payments`.`pmtStudId` = `students_table`.`studentId`
+WHERE `students_table`.`studClass` = \'10\'
+AND `students_table`.`studAcademicYear` = \'1\'
+AND `students_table`.`studEnrolCategory` = \'new\'
+AND `requirementstable`.`reqCurrency` = \'USD\'
+GROUP BY `students_table`.`studentId`, `students_table`.`studentName`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `students_table`.`studentId`, `requirementstable`.`reqCurrency`, `students_table`.`studentName`, COALESCE(SUM(payments.pmtAmt), 0) as total_paid
+FROM `students_table`
+LEFT JOIN `payments` ON `payments`.`pmtStudId` = `students_table`.`studentId`
+WHERE `students_table`.`studClass` = :students_table.studClass:
+AND `students_table`.`studAcademicYear` = :students_table.studAcademicYear:
+AND `students_table`.`studEnrolCategory` = :students_table.studEnrolCategory:
+AND `requirementstable`.`reqCurrency` = :requirementstable.reqCurrency:
+GROUP BY `students_table`.`studentId`, `students_table`.`studentName`', [...], false)
+ 5 SYSTEMPATH\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\ClassesController.php(292): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ClassesController->get_balance_list('10')
+ 9 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClassesController))
+10 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\cbps\\public\\index.php')
+INFO - 2025-07-22 12:20:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-07-22 12:20:55 --> mysqli_sql_exception: Unknown column 'requirementstable.reqCurrency' in 'field list' in C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT `student...', 0)
+#1 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `student...')
+#2 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `student...')
+#3 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `student...', Array, false)
+#4 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\app\Controllers\ClassesController.php(292): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\CodeIgniter.php(934): App\Controllers\ClassesController->get_balance_list('10')
+#8 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClassesController))
+#9 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAG...')
+#12 {main}
+CRITICAL - 2025-07-22 12:20:55 --> Unknown column 'requirementstable.reqCurrency' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query('SELECT `students_table`.`studentId`, `requirementstable`.`reqCurrency`, `students_table`.`studentName`, COALESCE(SUM(payments.pmtAmt), 0) as total_paid
+FROM `students_table`
+LEFT JOIN `payments` ON `payments`.`pmtStudId` = `students_table`.`studentId`
+WHERE `students_table`.`studClass` = \'10\'
+AND `students_table`.`studAcademicYear` = \'1\'
+AND `students_table`.`studEnrolCategory` = \'new\'
+AND `requirementstable`.`reqCurrency` = \'USD\'
+GROUP BY `students_table`.`studentId`, `students_table`.`studentName`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `students_table`.`studentId`, `requirementstable`.`reqCurrency`, `students_table`.`studentName`, COALESCE(SUM(payments.pmtAmt), 0) as total_paid
+FROM `students_table`
+LEFT JOIN `payments` ON `payments`.`pmtStudId` = `students_table`.`studentId`
+WHERE `students_table`.`studClass` = \'10\'
+AND `students_table`.`studAcademicYear` = \'1\'
+AND `students_table`.`studEnrolCategory` = \'new\'
+AND `requirementstable`.`reqCurrency` = \'USD\'
+GROUP BY `students_table`.`studentId`, `students_table`.`studentName`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `students_table`.`studentId`, `requirementstable`.`reqCurrency`, `students_table`.`studentName`, COALESCE(SUM(payments.pmtAmt), 0) as total_paid
+FROM `students_table`
+LEFT JOIN `payments` ON `payments`.`pmtStudId` = `students_table`.`studentId`
+WHERE `students_table`.`studClass` = \'10\'
+AND `students_table`.`studAcademicYear` = \'1\'
+AND `students_table`.`studEnrolCategory` = \'new\'
+AND `requirementstable`.`reqCurrency` = \'USD\'
+GROUP BY `students_table`.`studentId`, `students_table`.`studentName`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `students_table`.`studentId`, `requirementstable`.`reqCurrency`, `students_table`.`studentName`, COALESCE(SUM(payments.pmtAmt), 0) as total_paid
+FROM `students_table`
+LEFT JOIN `payments` ON `payments`.`pmtStudId` = `students_table`.`studentId`
+WHERE `students_table`.`studClass` = :students_table.studClass:
+AND `students_table`.`studAcademicYear` = :students_table.studAcademicYear:
+AND `students_table`.`studEnrolCategory` = :students_table.studEnrolCategory:
+AND `requirementstable`.`reqCurrency` = :requirementstable.reqCurrency:
+GROUP BY `students_table`.`studentId`, `students_table`.`studentName`', [...], false)
+ 5 SYSTEMPATH\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\ClassesController.php(292): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ClassesController->get_balance_list('10')
+ 9 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClassesController))
+10 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\cbps\\public\\index.php')
+INFO - 2025-07-22 12:33:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-07-22 12:33:08 --> mysqli_sql_exception: Unknown column 'requirementstable.reqCurrency' in 'field list' in C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT `student...', 0)
+#1 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `student...')
+#2 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `student...')
+#3 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `student...', Array, false)
+#4 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\app\Controllers\ClassesController.php(292): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\CodeIgniter.php(934): App\Controllers\ClassesController->get_balance_list('10')
+#8 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClassesController))
+#9 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\PYTHAGORAS\Desktop\codeigniter projects\cbps\system\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAG...')
+#12 {main}
+CRITICAL - 2025-07-22 12:33:08 --> Unknown column 'requirementstable.reqCurrency' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query('SELECT `students_table`.`studentId`, `requirementstable`.`reqCurrency`, `students_table`.`studentName`, COALESCE(SUM(payments.pmtAmt), 0) as total_paid
+FROM `students_table`
+LEFT JOIN `payments` ON `payments`.`pmtStudId` = `students_table`.`studentId`
+WHERE `students_table`.`studClass` = \'10\'
+AND `students_table`.`studAcademicYear` = \'1\'
+AND `students_table`.`studEnrolCategory` = \'new\'
+AND `requirementstable`.`reqCurrency` = \'USD\'
+GROUP BY `students_table`.`studentId`, `students_table`.`studentName`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `students_table`.`studentId`, `requirementstable`.`reqCurrency`, `students_table`.`studentName`, COALESCE(SUM(payments.pmtAmt), 0) as total_paid
+FROM `students_table`
+LEFT JOIN `payments` ON `payments`.`pmtStudId` = `students_table`.`studentId`
+WHERE `students_table`.`studClass` = \'10\'
+AND `students_table`.`studAcademicYear` = \'1\'
+AND `students_table`.`studEnrolCategory` = \'new\'
+AND `requirementstable`.`reqCurrency` = \'USD\'
+GROUP BY `students_table`.`studentId`, `students_table`.`studentName`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `students_table`.`studentId`, `requirementstable`.`reqCurrency`, `students_table`.`studentName`, COALESCE(SUM(payments.pmtAmt), 0) as total_paid
+FROM `students_table`
+LEFT JOIN `payments` ON `payments`.`pmtStudId` = `students_table`.`studentId`
+WHERE `students_table`.`studClass` = \'10\'
+AND `students_table`.`studAcademicYear` = \'1\'
+AND `students_table`.`studEnrolCategory` = \'new\'
+AND `requirementstable`.`reqCurrency` = \'USD\'
+GROUP BY `students_table`.`studentId`, `students_table`.`studentName`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `students_table`.`studentId`, `requirementstable`.`reqCurrency`, `students_table`.`studentName`, COALESCE(SUM(payments.pmtAmt), 0) as total_paid
+FROM `students_table`
+LEFT JOIN `payments` ON `payments`.`pmtStudId` = `students_table`.`studentId`
+WHERE `students_table`.`studClass` = :students_table.studClass:
+AND `students_table`.`studAcademicYear` = :students_table.studAcademicYear:
+AND `students_table`.`studEnrolCategory` = :students_table.studEnrolCategory:
+AND `requirementstable`.`reqCurrency` = :requirementstable.reqCurrency:
+GROUP BY `students_table`.`studentId`, `students_table`.`studentName`', [...], false)
+ 5 SYSTEMPATH\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\ClassesController.php(292): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ClassesController->get_balance_list('10')
+ 9 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClassesController))
+10 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\cbps\\public\\index.php')
+INFO - 2025-07-22 12:35:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 12:36:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 12:38:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 12:43:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 12:48:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 12:49:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 12:51:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 13:04:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-07-22 13:04:05 --> Undefined variable $total_paid
+in APPPATH\Views\dashboard\a_class_payment_list.php on line 22.
+ 1 APPPATH\Views\dashboard\a_class_payment_list.php(22): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $total_paid', 'C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\cbps\\app\\Views\\dashboard\\a_class_payment_list.php', 22)
+ 2 SYSTEMPATH\View\View.php(213): include('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\cbps\\app\\Views\\dashboard\\a_class_payment_list.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('dashboard/a_class_payment_list', [], true)
+ 5 APPPATH\Controllers\ClassesController.php(313): view('dashboard/a_class_payment_list', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ClassesController->get_balance_list('10')
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClassesController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\PYTHAGORAS\\Desktop\\codeigniter projects\\cbps\\public\\index.php')
+INFO - 2025-07-22 13:09:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 13:09:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 13:22:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 13:24:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 13:24:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 13:28:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 13:28:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 13:30:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 13:30:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 13:41:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 13:41:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 14:49:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 14:49:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 15:19:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 15:19:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 17:17:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-22 17:17:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
