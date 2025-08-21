@@ -19,6 +19,7 @@
 <div class="container my-5">
   <div class="row">
     <div class="col-md-8">
+          <img src="/uploads/imgs/school.jpg" alt="Rev. Comfort Bedell Marshall in leadership role" class="img-fluid mb-3 rounded shadow">
       <!-- History Section -->
       <div class="card mb-4 shadow-sm">
         <div class="card-header alert alert-primary text-primary d-flex justify-content-between align-items-center" data-bs-toggle="collapse" href="#historySection" role="button">
@@ -175,6 +176,24 @@
     </div>
 
     <div class="col-md-4 sidebar">
+
+      <aside class="single_sidebar_widget popular_post_widget mt-4">
+            <h3 class="widget_title"><i class="fa-solid fa-user-tie me-2"></i> About The Preparitress</h3>
+            <img src="/uploads/imgs/bedell.png" alt="Rev. Comfort Bedell Marshall in leadership role" class="img-fluid mb-3 rounded shadow">
+            <p>
+                Beyond education, Rev. Marshall has served as Development Superintendent of Montserrado County, President of the Liberia Marketing Association, and in various leadership roles, impacting communities across Liberia.
+            </p>
+            
+            <h5 class="fw-bold mt-4"><i class="fa-solid fa-quote-left me-2"></i> Testimonial</h5>
+            <blockquote class="blockquote p-3 bg-light rounded">
+                <p class="mb-0 fst-italic">“Rev. Marshall’s vision has inspired a generation of students to dream big and serve others.”</p>
+                <footer class="blockquote-footer mt-2">Alumnus, Class of 2018</footer>
+            </blockquote>
+            <a href="/the_founder" class="btn btn-primary btn-sm mb-3">
+                <i class="fa-solid fa-book-open me-2"></i> Read Full Profile
+            </a>
+        </aside>
+        
       <!-- Quick Facts Card -->
       <div class="card mb-4 shadow-sm">
         <div class="card-header bg-light">
@@ -211,7 +230,7 @@
               <?php foreach ($gallery_images as $image): ?>
                 <div class="col-6" style="padding: 0;">
                   <div style="width: 100%; height: 200px; overflow: hidden;">
-                    <img src="/uploads/gallery/<?= esc($image['galImgPic']) ?>" 
+                    <img src="/Uploads/gallery/<?= esc($image['galImgPic']) ?>" 
                          class="w-100 h-100" 
                          style="object-fit: cover;"
                          alt="<?= esc($image['galImgPic'] ?? 'Gallery Image') ?>">
@@ -229,6 +248,8 @@
           </div>
         </div>
       </div>
+
+     
 
     </div>
   </div>

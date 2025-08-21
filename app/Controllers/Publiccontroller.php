@@ -472,6 +472,33 @@ class Publiccontroller extends BaseController
         return view('public/' . $file_to_show, $data);
     }
 
+    // THE FOUNDER METHOD
+    public function the_founder()
+    {
+        $data = [];
+        $data['meta'] = [
+            'title' => 'Christiana Bedell Preparatory School | The Founder',
+            'description' => 'Learn about the founder of Christiana Bedell Preparatory School, whose vision and dedication have shaped the institution.',
+            'keywords' => 'Christiana Bedell Preparatory School, founder, Liberia, school history, visionary leader',
+            'image' => base_url('public_assets/img/founder-banner.jpg'),
+            'og_title' => 'Christiana Bedell Preparatory School | The Founder',
+            'og_description' => 'Discover the inspiring story of the founder of Christiana Bedell Preparatory School in Liberia.',
+            'og_image' => base_url('public_assets/img/founder-banner.jpg'),
+            'og_url' => base_url('the-founder'),
+            'og_type' => 'website',
+            'og_site_name' => 'Christiana Bedell Preparatory School',
+            'og_locale' => 'en_US'
+        ];
+
+        $data['founder_details'] = [
+            'name' => 'Christiana Bedell',
+            'bio' => 'Christiana Bedell is the visionary founder of Christiana Bedell Preparatory School. With a passion for education and community development, she established the school in 2001 to provide quality education and vocational training to students in Liberia.',
+            'image' => base_url('public_assets/img/founder.jpg')
+        ];
+
+        return view('public/the_founder', $data);
+    }
+
     // PROMOTION LIST METHOD
     public function public_promotion_list()
     {

@@ -47,6 +47,7 @@ $routes->get('news/(:any)', 'Publiccontroller::view_news/$1');
 $routes->get('faculties', 'Publiccontroller::staff');
 
 
+$routes->get("the_founder", "Publiccontroller::the_founder");
 $routes->get('about', 'Publiccontroller::about');
 $routes->get('gallery', 'Publiccontroller::gallery');
 $routes->get('admission', 'Publiccontroller::admissions');
@@ -144,8 +145,6 @@ $routes->post("/dashboard/documents/upload", 'DocumentController::upload');
 $routes->get("/dashboard/documents/accessibility/(:num)", 'DocumentController::accessbility/$1');
 $routes->get("/dashboard/documents/delete/(:num)", 'DocumentController::delete/$1');
 $routes->get("/dashboard/documents/download/(:num)", 'DocumentController::download/$1');
-
-
 
 $routes->get('/dashboard/students', 'StudentController::index');
 $routes->post('/dashboard/student/store', 'StudentController::store');
